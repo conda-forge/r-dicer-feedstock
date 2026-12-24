@@ -3,7 +3,7 @@
 
 package:
   name: r-dicer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: df4c912a1cbae643a5b43b6905ccd40660b3dee9e431702ae0b5b63dfd00923e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
